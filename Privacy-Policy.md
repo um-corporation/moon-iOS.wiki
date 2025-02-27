@@ -68,4 +68,4 @@ We may update this Privacy Policy periodically. Any changes will be reflected in
 
 If you have any questions or concerns about this Privacy Policy, please contact us at:
 
-Email: um.corporation@gmail.com
+Email: corporation.um@gmail.com
